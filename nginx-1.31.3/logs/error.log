@@ -1,0 +1,7 @@
+2026/08/20 08:55:29 [error] 11292#1892: *1 CreateFile() "C:\Users\CEPI\Desktop\Lara3C\nginx-1.31.3/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/08/20 09:15:18 [notice] 9948#12664: signal process started
+2026/08/27 08:31:19 [emerg] 18296#18376: invalid number of arguments in "root" directive in C:\Users\CEPI\Desktop\Lara3C\nginx-1.31.3/conf/nginx.conf:24
+2026/08/27 08:39:46 [error] 20112#2128: *1 directory index of "C:/Users/CEPI/Desktop/Lara3C/nginx-1.31.3/html/sites/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost:8080"
+2026/08/27 08:40:08 [notice] 16268#18488: signal process started
+2026/08/27 08:40:30 [error] 19616#18724: *1 directory index of "C:/Users/CEPI/Desktop/Lara3C/nginx-1.31.3/html/sites/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET / HTTP/1.1", host: "localhost:8080"
+2026/08/27 08:41:13 [notice] 20240#20244: signal process started
